@@ -1,0 +1,12 @@
+# YOLO cache
+data/train/labels.cache
+data/val/labels.cache
+data/test/labels.cache
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
